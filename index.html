@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lifeforms</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo"><i></i>Lifeforms</div><div class="tabs"><button id="t2d" class="on">Life</button><button id="t1d">Rule strip</button><button id="theme" aria-label="Toggle theme">◐</button></div></header>
+<main><div class="stage"><canvas id="cv" width="720" height="480"></canvas><div id="stat" class="stat"></div></div>
+<aside id="p2d"><div class="card"><h2>Pattern</h2><select id="pat"></select><button id="place">Place</button></div>
+<div class="card"><h2>Rule</h2><select id="rule"><option>B3/S23</option><option>B36/S23</option><option>B2/S</option><option>B3678/S34678</option></select><div class="note" id="rn">Conway's Life</div></div>
+<div class="card"><h2>Run</h2><div class="row"><button id="play" class="go">Play</button><button id="stepb">Step</button><button id="rand">Random</button><button id="clr">Clear</button></div><label>Speed<input id="spd" type="range" min="1" max="30" value="12"></label></div></aside>
+<aside id="p1d" hidden><div class="card"><h2>Rule number</h2><input id="num" type="number" min="0" max="255" value="90"><div class="row" id="quick"></div><div class="note">Each cell looks at itself and its two neighbours. The 8 possible neighbourhoods map to the bits of the rule number.</div></div></aside></main>
+<script type="module" src="app.js"></script></body></html>

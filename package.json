@@ -1,0 +1,1 @@
+{ "name": "lifeforms", "version": "1.0.0", "description": "Cellular automata explorer: Conway's Life and variants on a wrapping grid, RLE pattern import and Wolfram's one dimensional rules.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8804" }, "license": "MIT" }
